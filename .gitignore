@@ -17,6 +17,9 @@ secrets.*
 # copies in site/assets/, so it does not need these.
 source-files/
 
+# Paper PDFs: publisher copyrights, plus unpublished manuscripts
+papers/
+
 # ---------------------------------------------------------------
 # Python
 # ---------------------------------------------------------------
