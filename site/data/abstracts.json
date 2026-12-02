@@ -119,6 +119,13 @@
    "source": "OpenAlex",
    "source_url": "https://doi.org/10.1016/j.dib.2026.113461",
    "checked": 1795762053
+  },
+  "deepfake detection in the era of generative ai a comprehensive survey of methods benchmarks generalization and open challenges": {
+   "title": "Deepfake Detection in the Era of Generative AI: A Comprehensive Survey of Methods, Benchmarks, Generalization, and Open Challenges",
+   "abstract": "Deepfakes, synthetic or manipulated media produced by deep generative models, have evolved from crude face swaps into photorealistic video, image, and voice forgeries that can be produced by anyone with consumer hardware. Their misuse in fraud, non-consensual imagery, political disinformation, and identity attacks has made reliable detection a pressing scientific and societal problem. This article presents a comprehensive survey of deepfake detection that spans visual, audio, and audio-visual modalities. We first organize deepfake generation into a unified taxonomy covering face swapping, face reenactment, attribute editing, lip synchronization, entire-face and full-scene synthesis, and speech synthesis, and we trace the shift from autoencoders and generative adversarial networks to diffusion and autoregressive generators. We then formalize the detection problem, including binary classification, spatial and temporal localization, and source attribution, and we review the associated evaluation metrics. Building on this foundation, we propose a cue-centric taxonomy of detectors that groups more than one hundred representative methods into physiological, spatial, frequency, blending-based, temporal, identity-aware, foundation-model, and multimodal families, and we analyze the inductive bias, strengths, and failure modes of each family. We further catalogue the major datasets and benchmarks, critically examine evaluation practices with a focus on cross-dataset generalization, and discuss robustness against compression and adversarial attacks, fairness, explainability, provenance, and regulation. Finally, we identify open challenges and outline a research agenda for detectors that generalize to unseen generators and remain trustworthy in real-world deployment.",
+   "source": "OpenAlex",
+   "source_url": "https://doi.org/10.1109/access.2026.3758431",
+   "checked": 1796215663
   }
  }
 }

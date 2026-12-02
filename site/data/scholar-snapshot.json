@@ -30,6 +30,14 @@
  ],
  "publications": [
   {
+   "title": "Deepfake Detection in the Era of Generative AI: A Comprehensive Survey of Methods, Benchmarks, Generalization, and Open Challenges",
+   "authors": "MT Hasan",
+   "venue": "IEEE Access",
+   "year": 2026,
+   "citations": 0,
+   "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SFfUSOIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=SFfUSOIAAAAJ:5nxA0vEk-isC"
+  },
+  {
    "title": "A Bilingual Bangla–Chittagonian Parallel Dataset for Low-Resource Machine Translation and Transformer-Based Modeling",
    "authors": "HH Rupok, S Sutradhar, E Hasan, MMH Jony, MH Bipul, M Islam, ...",
    "venue": "Data in Brief, 113461",
@@ -166,5 +174,5 @@
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SFfUSOIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=SFfUSOIAAAAJ:u5HHmVD_uO8C"
   }
  ],
- "fetched_at": "2026-12-02T04:00:07+00:00"
+ "fetched_at": "2026-12-02T12:48:02+00:00"
 }
