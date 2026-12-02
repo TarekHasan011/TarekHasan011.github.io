@@ -64,6 +64,9 @@ DEFAULT_CONFIG = {
         # Impact Factor from Elsevier's journal page (Nov 2026); quartile is Scopus Q1 (confirmed by Tarek).
         {"key": "dib", "name": "Data in Brief", "match": "data in brief",
          "issn": "2352-3409", "jcr_if": 1.9, "jcr_quartile": "Q1"},
+        # Impact Factor 4.2 from IEEE Xplore (Dec 2026); Scopus Q1 (81st-91st percentile in all categories).
+        {"key": "ieeeaccess", "name": "IEEE Access", "match": "ieee access",
+         "issn": "2169-3536", "jcr_if": 4.2, "jcr_quartile": "Q1"},
     ],
 }
 

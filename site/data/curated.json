@@ -6,6 +6,14 @@
     "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, Budapest, Hungary, pp. 45421–45454",
     "badges": [{"label": "CORE A*", "tone": "gold"}]
   },
+  "deepfake detection in the era of generative ai": {
+    "type": "journal",
+    "journal": "ieeeaccess",
+    "url": "https://doi.org/10.1109/ACCESS.2026.3758431",
+    "authors": "Md. Tarek Hasan",
+    "venue": "IEEE Access (early access), 2026",
+    "badges": [{"label": "Sole author", "tone": "outline"}]
+  },
   "a bilingual bangla": {
     "type": "journal",
     "journal": "dib",

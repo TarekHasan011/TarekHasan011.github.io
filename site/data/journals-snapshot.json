@@ -64,8 +64,21 @@
     "h_index": 92
    },
    "scopus": null
+  },
+  {
+   "key": "ieeeaccess",
+   "name": "IEEE Access",
+   "match": "ieee access",
+   "issn": "2169-3536",
+   "jcr_if": 4.2,
+   "jcr_quartile": "Q1",
+   "openalex": {
+    "two_year_mean_citedness": 8.51,
+    "h_index": 437
+   },
+   "scopus": null
   }
  ],
  "scopus_enabled": false,
- "fetched_at": "2026-12-02T12:50:04+00:00"
+ "fetched_at": "2026-12-02T12:50:38+00:00"
 }
