@@ -8,7 +8,7 @@
    "jcr_if": 9.1,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 12.05,
+    "two_year_mean_citedness": 12.06,
     "h_index": 322
    },
    "scopus": null
@@ -47,7 +47,7 @@
    "jcr_if": 4.5,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 6.88,
+    "two_year_mean_citedness": 6.89,
     "h_index": 102
    },
    "scopus": null
@@ -61,7 +61,7 @@
    "jcr_quartile": "Q1",
    "openalex": {
     "two_year_mean_citedness": 3.41,
-    "h_index": 92
+    "h_index": 93
    },
    "scopus": null
   },
@@ -73,12 +73,12 @@
    "jcr_if": 4.2,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 8.52,
-    "h_index": 439
+    "two_year_mean_citedness": 8.53,
+    "h_index": 440
    },
    "scopus": null
   }
  ],
  "scopus_enabled": false,
- "fetched_at": "2026-12-06T08:00:30+00:00"
+ "fetched_at": "2026-12-07T04:00:14+00:00"
 }
