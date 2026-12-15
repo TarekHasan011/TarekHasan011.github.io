@@ -2,8 +2,8 @@
  "name": "Md. Tarek Hasan",
  "profile_url": "https://scholar.google.com/citations?user=SFfUSOIAAAAJ&hl=en",
  "metrics": {
-  "citations": 230,
-  "citations_recent": 229,
+  "citations": 231,
+  "citations_recent": 230,
   "h_index": 6,
   "h_index_recent": 6,
   "i10_index": 5,
@@ -21,11 +21,11 @@
   },
   {
    "year": 2025,
-   "citations": 81
+   "citations": 80
   },
   {
    "year": 2026,
-   "citations": 90
+   "citations": 92
   }
  ],
  "publications": [
@@ -146,7 +146,7 @@
    "authors": "MT Hasan, MAE Hossain, MSH Mukta, A Akter, M Ahmed, S Islam",
    "venue": "Future Internet 15 (5), 179",
    "year": 2023,
-   "citations": 144,
+   "citations": 145,
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SFfUSOIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=SFfUSOIAAAAJ:9yKSN-GCB0IC"
   },
   {
@@ -174,5 +174,5 @@
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SFfUSOIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=SFfUSOIAAAAJ:u5HHmVD_uO8C"
   }
  ],
- "fetched_at": "2026-12-14T11:39:11+00:00"
+ "fetched_at": "2026-12-15T13:00:46+00:00"
 }
