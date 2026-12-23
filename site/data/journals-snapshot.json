@@ -60,7 +60,7 @@
    "jcr_if": 1.9,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 3.47,
+    "two_year_mean_citedness": 3.48,
     "h_index": 94
    },
    "scopus": null
@@ -73,12 +73,12 @@
    "jcr_if": 4.2,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 8.7,
+    "two_year_mean_citedness": 8.71,
     "h_index": 446
    },
    "scopus": null
   }
  ],
  "scopus_enabled": false,
- "fetched_at": "2026-12-23T06:25:41+00:00"
+ "fetched_at": "2026-12-23T14:30:06+00:00"
 }
