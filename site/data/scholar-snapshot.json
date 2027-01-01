@@ -8,7 +8,7 @@
   "h_index_recent": 6,
   "i10_index": 5,
   "i10_index_recent": 5,
-  "recent_label": "Since 2021"
+  "recent_label": "Since 2022"
  },
  "citations_per_year": [
   {
@@ -25,7 +25,7 @@
   },
   {
    "year": 2026,
-   "citations": 94
+   "citations": 93
   }
  ],
  "publications": [
@@ -174,5 +174,5 @@
    "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SFfUSOIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=SFfUSOIAAAAJ:u5HHmVD_uO8C"
   }
  ],
- "fetched_at": "2026-12-30T07:03:09+00:00"
+ "fetched_at": "2027-01-01T07:30:24+00:00"
 }

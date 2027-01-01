@@ -8,7 +8,7 @@
    "jcr_if": 9.1,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 12.19,
+    "two_year_mean_citedness": 11.79,
     "h_index": 326
    },
    "scopus": null
@@ -21,7 +21,7 @@
    "jcr_if": 5.3,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 11.72,
+    "two_year_mean_citedness": 11.51,
     "h_index": 62
    },
    "scopus": null
@@ -34,7 +34,7 @@
    "jcr_if": 4.6,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 11.71,
+    "two_year_mean_citedness": 13.36,
     "h_index": 134
    },
    "scopus": null
@@ -47,7 +47,7 @@
    "jcr_if": 4.5,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 6.96,
+    "two_year_mean_citedness": 7.54,
     "h_index": 104
    },
    "scopus": null
@@ -60,7 +60,7 @@
    "jcr_if": 1.9,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 3.48,
+    "two_year_mean_citedness": 3.92,
     "h_index": 95
    },
    "scopus": null
@@ -73,12 +73,12 @@
    "jcr_if": 4.2,
    "jcr_quartile": "Q1",
    "openalex": {
-    "two_year_mean_citedness": 8.72,
-    "h_index": 447
+    "two_year_mean_citedness": 8.2,
+    "h_index": 448
    },
    "scopus": null
   }
  ],
  "scopus_enabled": false,
- "fetched_at": "2026-12-31T07:07:19+00:00"
+ "fetched_at": "2027-01-01T07:30:25+00:00"
 }
